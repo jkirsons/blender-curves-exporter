@@ -1,0 +1,121 @@
+# Blender Add-on Manifest for Curve JSON Exporter
+# This file defines the add-on metadata and configuration
+# Example of manifest file for a Blender extension
+# Change the values according to your extension
+
+id = "curve_exporter"
+name = "Curve JSON Exporter"
+version = "1.0.0"
+schema_version = "1.0.0"
+tagline = "This is another extension"
+# Supported types: "add-on", "theme"
+type = "add-on"
+maintainer = "Jason"
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+blender_version_min = "4.2.0"
+
+[blender]
+# Minimum Blender version required
+min_version = "3.0.0"
+# Maximum Blender version (optional, leave empty for no limit)
+max_version = ""
+
+[addon]
+# Add-on name (displayed in Blender's add-on preferences)
+name = "Curve JSON Exporter"
+# Add-on description
+description = "Export curves to JSON format, similar to gltf_curve_exporter but with JSON output"
+# Add-on author
+author = "Your Name"
+# Add-on version
+version = "1.0.0"
+# Add-on category
+category = "Import-Export"
+# Add-on location in Blender UI
+location = "File > Export > Curve JSON (.json)"
+# Add-on documentation URL (optional)
+doc_url = ""
+# Add-on tracker URL (optional)
+tracker_url = ""
+# Add-on support URL (optional)
+support_url = ""
+# Add-on warning message (optional)
+warning = ""
+# Add-on icon (optional, path to icon file)
+icon = ""
+# Add-on license
+license = "MIT"
+# Add-on tags for categorization
+tags = ["curve", "export", "json", "gltf", "geometry"]
+
+# Files to include in the add-on
+[[files]]
+# Main add-on file
+source = "__init__.py"
+# Destination path (relative to add-on root)
+destination = "__init__.py"
+
+# Optional: Include test script
+[[files]]
+source = "test_curves.py"
+destination = "test_curves.py"
+
+# Optional: Include README
+[[files]]
+source = "README.md"
+destination = "README.md"
+
+# Add-on dependencies (if any)
+[dependencies]
+# No external dependencies required
+# If you had dependencies, you would list them here:
+# requests = ">=2.25.0"
+# numpy = ">=1.19.0"
+
+# Add-on permissions (optional)
+[permissions]
+files = "Export curves to JSON"
+
+
+# Add-on settings (optional)
+[settings]
+# Default settings for the add-on
+export_selected = false
+export_mesh_curves = true
+export_curve_objects = true
+
+# Add-on requirements
+[requirements]
+# Python version requirement
+python = ">=3.7"
+# Operating system support
+platforms = ["windows", "linux", "macos"]
+
+# Add-on metadata for distribution
+[metadata]
+# Keywords for search
+keywords = ["curve", "export", "json", "geometry", "spline", "bezier", "nurbs"]
+# Long description
+long_description = """
+A Blender add-on that exports curves to JSON format, similar to the gltf_curve_exporter 
+but with JSON output instead of GLTF. Supports Bezier, Poly, and NURBS curves, as well 
+as mesh edge loops converted to curves.
+
+Features:
+- Export Blender curve objects (Bezier, Poly, NURBS) to JSON format
+- Export mesh edge loops as curves
+- Support for both selected objects and all objects in the scene
+- Configurable export options
+- Preserves curve properties including handles, weights, and spline types
+"""
+# Homepage URL
+homepage = ""
+# Repository URL
+repository = ""
+# Issue tracker URL
+issues = ""
+# Changelog URL
+changelog = ""
+
